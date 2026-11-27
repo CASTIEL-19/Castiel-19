@@ -29,5 +29,5 @@ Tenho grande interesse na área de **Cibersegurança** (com formação complemen
 
 ### 📫 Como falar comigo
 
-* **LinkedIn:** nkedin.com/in/michelly-dias-dos-santos-82839035a/
+* **LinkedIn:** linkedin.com/in/michelly-dias-dos-santos-82839035a/
 * **E-mail:** michellydiassantos2006@gmail.com
